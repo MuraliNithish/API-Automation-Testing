@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "types": ["cypress"],
+    "target": "es6",
+    "lib": ["es6", "dom"],
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "allowJs": true
+  },
+  "include": ["cypress/**/*.ts"]
+}

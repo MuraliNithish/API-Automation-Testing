@@ -1,0 +1,575 @@
+{
+  "validFarmerId": {
+    "farmerId": 91040
+  },
+  "invalidFarmerId": {
+    "farmerId": "!@#$*&^%)(+=<>?/|"
+  },
+  "emptyFarmerId": {
+    "farmerId": ""
+  },
+  "LongFarmerId": {
+    "farmerId": 12121312121212
+  },
+  "emptyString": {
+    "farmerId": " "
+  },
+  "invalidsFarmerId": {
+    "farmerId": "abcd"
+  },
+  "validLiveStockId": {
+    "id": 227
+  },
+  "invalidLiveStockId": {
+    "id": "!@#$%^&*()=+[]{}<>?"
+  },
+  "emptyLiveStockId": {
+    "id": " "
+  },
+  "longLiveStockId": {
+    "id":12121312121212
+  },
+  "invalidsLiveStockId":{
+    "id":"adfhgjjkll"
+  },
+    "createLiveStock": {
+    "breed": "Husky",
+    "age": 17,
+    "count": 10,
+    "tags": "Chihuahua21",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "17",
+        "usageId": "21"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "withoutFarmerId": {
+    "breed": "Husky",
+    "age": 17,
+    "count": 10,
+    "tags": "Chihuahua21",
+    "vaccinated": "Yes",
+    "farmerId": "",
+    "livestockUses": [
+      {
+        "quantity": "17",
+        "usageId": "21"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "withoutBreed": {
+    "breed": "",
+    "age": 17,
+    "count": 10,
+    "tags": "Chihuahua21",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "17",
+        "usageId": "21"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "withoutAge": {
+    "breed": "Test Breed",
+    "age": "",
+    "count": 10,
+    "tags": "Chihuahua21",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "17",
+        "usageId": "21"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "withoutCount": {
+    "breed": "Test Breed",
+    "age": 17,
+    "count": "",
+    "tags": "Chihuahua21",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "17",
+        "usageId": "21"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "withoutVaccinated": {
+    "breed": "Test Breed",
+    "age": 17,
+    "count": 20,
+    "tags": "Chihuahua21",
+    "vaccinated": "",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "17",
+        "usageId": "21"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "withoutTags": {
+    "breed": "Test Breed",
+    "age": 17,
+    "count": 20,
+    "tags": "",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "17",
+        "usageId": "21"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "withoutType": {
+    "breed": "Test Breed",
+    "age": 17,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "17",
+        "usageId": "21"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": "",
+        "lookupValue": ""
+      }
+    ]
+  },
+  "withoutUsageId": {
+    "breed": "Test Breed",
+    "age": 17,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "17",
+        "usageId": ""
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "withoutQuantity": {
+    "breed": "Test Breed",
+    "age": 17,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "",
+        "usageId": "21"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "withoutLookUp": {
+    "breed": "Test Breed",
+    "age": 17,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "17",
+        "usageId": "21"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": "",
+        "lookupValue": 11
+      }
+    ]
+  },
+  "withoutLookValue": {
+    "breed": "Test Breed",
+    "age": 17,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "17",
+        "usageId": "21"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": ""
+      }
+    ]
+  },
+  "withoutLiveStockUsage": {
+    "breed": "Test Breed",
+    "age": 17,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "",
+        "usageId": ""
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "invalidBreed": {
+    "breed": 1234,
+    "age": 17,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "11",
+        "usageId": "17"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "invalidAge": {
+    "breed": "Husky",
+    "age": "Ten",
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "11",
+        "usageId": "17"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "invalidCount": {
+    "breed": "Husky",
+    "age": 10,
+    "count": "Ten",
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "11",
+        "usageId": "17"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "invalidVaccinated": {
+    "breed": "Husky",
+    "age": 10,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": 10,
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "11",
+        "usageId": "17"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "invalidFarmerIds": {
+    "breed": "Husky",
+    "age": 10,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": "abc",
+    "livestockUses": [
+      {
+        "quantity": "11",
+        "usageId": "17"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "invalidLookup": {
+    "breed": "Husky",
+    "age": 10,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "11",
+        "usageId": "17"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": "!@#$%^&*()_==[]{}<>?/|",
+        "lookupValue": 11
+      }
+    ]
+  },
+  "invalidLookupNumber": {
+    "breed": "Husky",
+    "age": 10,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "11",
+        "usageId": "17"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": "abcd123",
+        "lookupValue": 11
+      }
+    ]
+  },
+  "invalidLookupValue": {
+    "breed": "Husky",
+    "age": 10,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "11",
+        "usageId": "17"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": "!@#$%^&()_+=[]{}|<>?/"
+      }
+    ]
+  },
+  "invalidLookupValues": {
+    "breed": "Husky",
+    "age": 10,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "11",
+        "usageId": "17"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": "abcd1234"
+      }
+    ]
+  },
+  "invalidUsageId": {
+    "breed": "Husky",
+    "age": 10,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "11",
+        "usageId": "!@#$%^&*()_+=-{}[]<>?/|"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "invalidUsageIds": {
+    "breed": "Husky",
+    "age": 10,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "11",
+        "usageId": 17
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "invalidUsageIdLetters": {
+    "breed": "Husky",
+    "age": 10,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "11",
+        "usageId": "abcd"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "invalidQuantity": {
+    "breed": "Husky",
+    "age": 10,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": 1234,
+        "usageId": "17"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  },
+  "invalidQuantityLetters": {
+    "breed": "Husky",
+    "age": 10,
+    "count": 20,
+    "tags": "TestTags12",
+    "vaccinated": "Yes",
+    "farmerId": 91040,
+    "livestockUses": [
+      {
+        "quantity": "abcd123!@#",
+        "usageId": "abc"
+      }
+    ],
+    "livestockLookup": [
+      {
+        "lookup": 17,
+        "lookupValue": 11
+      }
+    ]
+  }
+}

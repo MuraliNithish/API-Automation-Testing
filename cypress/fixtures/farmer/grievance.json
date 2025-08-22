@@ -1,0 +1,26 @@
+{
+    "validGrievance":{
+        "actionTaken":"New grievance",
+        "id":1
+    },
+    "invalidGrievance":{
+        "actionTaken":" ",
+        "id":""
+    },
+    "withoutActionTaken":{
+        "actionTaken":"",
+        "id":1
+    },
+    "withoutId":{
+        "actionTaken":"testing",
+        "id":""
+    },
+    "invalidId":{
+        "actionTaken":"test",
+        "id":12121132323232323
+    },
+    "invalidIdString":{
+        "actionTaken":"test",
+        "id":"abcd@#$!%^&*"
+    }
+}

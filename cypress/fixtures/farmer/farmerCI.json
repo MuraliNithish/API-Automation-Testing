@@ -1,0 +1,124 @@
+{
+  "createCI": {
+    "name": "MuraliNithish",
+    "description": "This is a description",
+    "length": 10,
+    "isGlobal": true,
+    "documentNeeded": true
+  },
+  "existingValidCI": {
+    "name": "MuraliNithish",
+    "description": "This is a description",
+    "length": 10,
+    "isGlobal": true,
+    "documentNeeded": true
+  },
+  "emptyStringCI": {
+    "name": "",
+    "description": " ",
+    "length": "",
+    "isGlobal": "",
+    "documentNeeded": ""
+  },
+  "createWithoutName": {
+    "description": "Missing name",
+    "length": 10,
+    "isGlobal": true,
+    "documentNeeded": true
+  },
+  "createWithoutDesc": {
+    "name": "Test",
+    "length": 10,
+    "isGlobal": true,
+    "documentNeeded": true
+  },
+  "createWithoutLength": {
+    "name": "Test",
+    "description": "Missing length",
+    "isGlobal": true,
+    "documentNeeded": true
+  },
+  "createWithoutIsGlobal": {
+    "name": "Test",
+    "description": "Missing isGlobal",
+    "length": 10,
+     "isGlobal": "",
+    "documentNeeded": true
+  },
+  "createWithoutDocumentNeeded": {
+    "name": "Test",
+    "description": "Missing documentNeeded",
+    "length": 10,
+    "isGlobal": true,
+    "documentNeeded": ""
+    
+  },
+  "createFalseCI": {
+    "name": "FalseCases",
+    "description": "All false values",
+    "length": 0,
+    "isGlobal": false,
+    "documentNeeded": false
+  },
+  "existingFalseCI": {
+    "name": "FalseCases",
+    "description": "All false values again",
+    "length": 0,
+    "isGlobal": false,
+    "documentNeeded": false
+  },
+  "createInvalidName": {
+    "name": 12345,
+    "description": "Invalid name type",
+    "length": 10,
+    "isGlobal": true,
+    "documentNeeded": true
+  },
+  "createInvalidLength": {
+    "name": "InvalidLength",
+    "description": "Length as string",
+    "length": "ten",
+    "isGlobal": true,
+    "documentNeeded": true
+  },
+   "validUser": {
+    "page": 0,
+    "limit": 10,
+    "search": "kavin"
+  },
+  "invalidUser": {
+    "page": "invalid",
+    "limit": "invalid",
+    "search": 2
+  },
+  "validUserId": {
+    "identifierId": 134
+  },
+  "invalidId": {
+    "identifierId": "!@#$"
+  },
+  "stringUserId": {
+    "identifierId": "abcd"
+  },
+  "negativeUserId": {
+    "identifierId": -5
+  },
+  "nullUserId": {
+    "identifierId": null
+  },
+  "deleteCI": {
+    "id": 31
+  },
+  "invalidSymbol": {
+    "id": "@!#$%^&*()"
+  },
+  "alreadyDeletedCI": {
+    "id": 31
+  },
+  "invalidCI": {
+    "id": "abc"
+  },
+  "emptyCI": {
+    "id": " "
+  }
+}

@@ -1,0 +1,20 @@
+{
+    "validOrgId":{
+        "id":31
+    },
+    "invalidOrgId":{
+        "id":"abcd"
+    },
+    "emptyString":{
+        "id":""
+    },
+    "invalidOrgIdLength":{
+        "id":2324223
+    },
+    "invalidSymbol":{
+        "id":"!@#$%^&*()<>?"
+    },
+    "longOrgId":{
+        "id":"232422323242434"
+    }
+}
